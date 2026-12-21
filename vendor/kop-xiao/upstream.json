@@ -2,8 +2,8 @@
   "repository": "https://github.com/KOP-XIAO/QuantumultX",
   "path": "Scripts/resource-parser.js",
   "branch": "master",
-  "commit": "3e2239c57195592b7c2f92746bf54032db9d8c9d",
-  "sha256": "7a3a6b2c2a1c87fc15b888aa8120a4a4dde0922835d2787b12028cbecee10114",
-  "sourceUrl": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/3e2239c57195592b7c2f92746bf54032db9d8c9d/Scripts/resource-parser.js",
-  "syncedAt": "2026-07-30T08:34:58.054Z"
+  "commit": "d360c3ad28f11686f13ae9fe3d377a84c76bc08f",
+  "sha256": "fbd7e018a51e86e01296a038e7c524c92544c2638b6692171be7c8042f9283a7",
+  "sourceUrl": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/d360c3ad28f11686f13ae9fe3d377a84c76bc08f/Scripts/resource-parser.js",
+  "syncedAt": "2026-12-21T10:55:45.431Z"
 }
